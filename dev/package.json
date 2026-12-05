@@ -1,0 +1,16 @@
+{
+  "name": "teacher-platform-dev",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "أدوات التطوير والاختبار المحلي لمنصة إدارة الطلاب (غير مطلوبة للنشر)",
+  "scripts": {
+    "db:reset": "./db.sh reset",
+    "test:db": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.13.0",
+    "ws": "^8.23.0"
+  }
+}

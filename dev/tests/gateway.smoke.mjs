@@ -1,0 +1,36 @@
+// فحص سريع للبوابة: تسجيل، دخول، دوال RPC، بوابة الزائر، رفع صورة
+const base = process.env.BASE || 'http://127.0.0.1:8787';
+const cfg = await (await fetch(base + '/config.js')).text();
+const anon = /"anonKey":"([^"]+)"/.exec(cfg)[1];
+const H = (tok) => ({ 'content-type': 'application/json', apikey: anon, authorization: 'Bearer ' + (tok || anon) });
+const j = async (r) => { const t = await r.text(); try { return JSON.parse(t); } catch { return t; } };
+const email = `smoke${Date.now()}@test.dev`;
+let r = await fetch(base + '/auth/v1/signup', { method: 'POST', headers: H(), body: JSON.stringify({ email, password: 'secret123' }) });
+const su = await j(r); console.log('signup', r.status, !!su.access_token);
+r = await fetch(base + '/auth/v1/token?grant_type=password', { method: 'POST', headers: H(), body: JSON.stringify({ email, password: 'secret123' }) });
+const ses = await j(r); console.log('login', r.status, ses.user?.email);
+r = await fetch(base + '/auth/v1/token?grant_type=password', { method: 'POST', headers: H(), body: JSON.stringify({ email, password: 'wrong' }) });
+console.log('bad login', r.status, (await j(r)).error_code);
+const tok = ses.access_token;
+const rpc = async (fn, args = {}, t = tok) => { const r = await fetch(`${base}/rest/v1/rpc/${fn}`, { method: 'POST', headers: H(t), body: JSON.stringify(args) }); return [r.status, await j(r)]; };
+console.log('me', JSON.stringify(await rpc('me')).slice(0, 120));
+console.log('create_org', JSON.stringify(await rpc('create_org', { p_name: 'اختبار البوابة' })).slice(0, 100));
+console.log('dup create_org', JSON.stringify(await rpc('create_org', { p_name: 'ثاني' })));
+console.log('demo', JSON.stringify(await rpc('load_demo_data')).slice(0, 120));
+const today = await rpc('get_today', {});
+console.log('get_today', today[0], today[1].sessions?.length);
+console.log('no-auth rpc', (await rpc('get_today', {}, anon))[0]);
+console.log('unknown fn', (await rpc('nope', {}))[0], 'bad param', (await rpc('me', { x: 1 }))[0]);
+console.log('portal anon', JSON.stringify(await rpc('portal_data', { p_phone: '01000000000', p_code: '1' }, anon)));
+console.log('void rpc', (await rpc('clear_demo_data'))[0]);
+// صورة
+const org = (await rpc('me'))[1].org.id;
+const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+const fd = new FormData(); fd.append('cacheControl', '3600'); fd.append('', new Blob([png], { type: 'image/png' }), 'a.png');
+r = await fetch(`${base}/storage/v1/object/student-photos/${org}/s1.png`, { method: 'POST', headers: { apikey: anon, authorization: 'Bearer ' + tok }, body: fd });
+console.log('upload', r.status, JSON.stringify(await j(r)));
+r = await fetch(`${base}/storage/v1/object/student-photos/other-org/s1.png`, { method: 'POST', headers: { apikey: anon, authorization: 'Bearer ' + tok }, body: fd });
+console.log('upload foreign', r.status);
+r = await fetch(`${base}/storage/v1/object/sign/student-photos/${org}/s1.png`, { method: 'POST', headers: H(tok), body: JSON.stringify({ expiresIn: 60 }) });
+const sg = await j(r); console.log('sign', r.status);
+r = await fetch(base + '/storage/v1' + sg.signedURL); console.log('signed get', r.status, r.headers.get('content-type'), (await r.arrayBuffer()).byteLength);

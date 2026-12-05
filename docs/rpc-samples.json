@@ -1,0 +1,1443 @@
+{
+ "me": {
+  "org": {
+   "id": "68b777ca-d630-4f80-9fd3-55332011341d",
+   "name": "أ/ سامي — رياضيات",
+   "subject": "رياضيات",
+   "currency": "ج",
+   "logo_url": null,
+   "settings": {
+    "demo": true
+   },
+   "timezone": "Africa/Cairo",
+   "card_note": "في حال فقد الكارت بلّغ المعلم",
+   "contact_phones": []
+  },
+  "email": "docs1795675264496@test",
+  "staff": {
+   "id": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5",
+   "name": "أ/ سامي — رياضيات",
+   "role": "owner",
+   "can_collect": true,
+   "allowed_centers": []
+  },
+  "today": "2026-11-26",
+  "user_id": "7c187e67-3380-4068-a71a-1e99a6463b5d"
+ },
+ "get_config": {
+  "staff": [
+   {
+    "id": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5",
+    "name": "أ/ سامي — رياضيات",
+    "role": "owner",
+    "active": true,
+    "can_collect": true,
+    "allowed_centers": []
+   }
+  ],
+  "terms": [
+   {
+    "id": "2f5d2bc7-1ea6-4850-b670-d629c45bea6d",
+    "name": "العام الدراسي الحالي",
+    "status": "active",
+    "ends_on": null,
+    "starts_on": "2026-11-26",
+    "created_at": "2026-11-26T08:41:04.507748+02:00"
+   }
+  ],
+  "groups": [
+   {
+    "id": "1aef716b-3019-445d-8c75-e200faef7516",
+    "name": "الثالث الثانوي — مجموعة أ",
+    "grade": "الصف الثالث الثانوي",
+    "active": true,
+    "term_id": "2f5d2bc7-1ea6-4850-b670-d629c45bea6d",
+    "schedule": [
+     {
+      "weekday": 0,
+      "end_time": "18:00",
+      "start_time": "16:00"
+     },
+     {
+      "weekday": 4,
+      "end_time": "18:00",
+      "start_time": "16:00"
+     }
+    ],
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "created_at": "2026-11-26T08:41:04.513966+02:00",
+    "archived_at": null,
+    "center_name": "سنتر النور",
+    "billing_mode": "per_session",
+    "monthly_price": 0,
+    "next_homework": "حل تمارين الفصل الثالث ص 45",
+    "package_price": 0,
+    "session_price": 60,
+    "student_count": 8,
+    "package_sessions": 8
+   },
+   {
+    "id": "9dea17f4-3299-46d4-9ae6-8f79ffbd60dc",
+    "name": "الثاني الثانوي — مجموعة ب",
+    "grade": "الصف الثاني الثانوي",
+    "active": true,
+    "term_id": "2f5d2bc7-1ea6-4850-b670-d629c45bea6d",
+    "schedule": [
+     {
+      "weekday": 4,
+      "end_time": "20:30",
+      "start_time": "18:30"
+     },
+     {
+      "weekday": 6,
+      "end_time": "20:30",
+      "start_time": "18:30"
+     }
+    ],
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "created_at": "2026-11-26T08:41:04.513966+02:00",
+    "archived_at": null,
+    "center_name": "سنتر النور",
+    "billing_mode": "monthly",
+    "monthly_price": 300,
+    "next_homework": null,
+    "package_price": 0,
+    "session_price": 0,
+    "student_count": 8,
+    "package_sessions": 8
+   },
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "centers": [
+   {
+    "id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "name": "سنتر النور",
+    "sort": 1,
+    "active": true,
+    "address": "شارع الجمهورية",
+    "share_pct": 20,
+    "created_at": "2026-11-26T08:41:04.513966+02:00",
+    "rent_monthly": 0
+   },
+   {
+    "id": "71114fae-6046-4985-8f74-5cb41df64683",
+    "name": "سنتر المستقبل",
+    "sort": 2,
+    "active": true,
+    "address": "ميدان المحطة",
+    "share_pct": 0,
+    "created_at": "2026-11-26T08:41:04.513966+02:00",
+    "rent_monthly": 1500
+   }
+  ],
+  "invites": [],
+  "templates": [
+   {
+    "id": "3bcb4835-3e12-42b2-892b-ad9d5e1fa203",
+    "body": "السلام عليكم ورحمة الله\nولي أمر الطالب/ة {اسم_الطالب}\nيسعدنا انضمام ابنكم/ابنتكم إلى {المجموعة} — {السنتر}.\nكود الطالب: {كود_الطالب}\nيمكنكم متابعة الحضور والواجب والدرجات والحساب من بوابة ولي الأمر:\n{رابط_البوابة}\nطريقة الدخول: رقم الهاتف المسجل ثم كود الطالب.\nأ/ {اسم_المعلم}",
+    "kind": "welcome",
+    "name": "ترحيب بالتسجيل",
+    "sort": 1,
+    "active": true,
+    "created_at": "2026-11-26T08:41:04.507748+02:00"
+   },
+   {
+    "id": "561792dd-e0c6-4e70-a8dd-f33d0d60d72b",
+    "body": "السلام عليكم ورحمة الله\nنفيدكم بأن الطالب/ة {اسم_الطالب} تغيّب عن حصة {المجموعة} بتاريخ {التاريخ}.\nنرجو الاطمئنان وإبلاغنا بالسبب.\nأ/ {اسم_المعلم}",
+    "kind": "absent",
+    "name": "غياب",
+    "sort": 2,
+    "active": true,
+    "created_at": "2026-11-26T08:41:04.507748+02:00"
+   },
+   "… (+5 عناصر أخرى، الإجمالي 7)"
+  ],
+  "exceptions": []
+ },
+ "get_today": {
+  "date": "2026-11-26",
+  "sessions": [
+   {
+    "id": "52b1ca68-86db-47fa-a597-23ba4ba3908b",
+    "kind": "regular",
+    "note": null,
+    "grade": "الصف الثالث الثانوي",
+    "price": 60,
+    "status": "open",
+    "present": 0,
+    "end_time": "18:00",
+    "expected": 8,
+    "group_id": "1aef716b-3019-445d-8c75-e200faef7516",
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "collected": 0,
+    "group_name": "الثالث الثانوي — مجموعة أ",
+    "start_time": "16:00",
+    "center_name": "سنتر النور",
+    "next_homework": "حل تمارين الفصل الثالث ص 45"
+   },
+   {
+    "id": "6c9ff3ab-b57b-4629-b616-1760d5691717",
+    "kind": "regular",
+    "note": null,
+    "grade": "الصف الأول الثانوي",
+    "price": 0,
+    "status": "open",
+    "present": 0,
+    "end_time": "19:00",
+    "expected": 8,
+    "group_id": "1133f3a0-1f0b-46d3-87d6-43734c4bcb3b",
+    "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+    "collected": 0,
+    "group_name": "الأول الثانوي — مجموعة ج",
+    "start_time": "17:00",
+    "center_name": "سنتر المستقبل",
+    "next_homework": null
+   },
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "collected_today": 0
+ },
+ "session_roster": {
+  "rows": [
+   {
+    "code": "10001",
+    "name": "أحمد محمد السيد",
+    "method": null,
+    "status": null,
+    "balance": 0,
+    "enrolled": true,
+    "homework": null,
+    "is_guest": false,
+    "photo_url": null,
+    "scanned_at": null,
+    "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+    "attendance_id": null,
+    "student_status": "active"
+   },
+   {
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "method": null,
+    "status": null,
+    "balance": 360,
+    "enrolled": true,
+    "homework": null,
+    "is_guest": false,
+    "photo_url": null,
+    "scanned_at": null,
+    "student_id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1",
+    "attendance_id": null,
+    "student_status": "active"
+   },
+   "… (+6 عناصر أخرى، الإجمالي 8)"
+  ],
+  "counts": {
+   "late": 0,
+   "absent": 0,
+   "guests": 0,
+   "excused": 0,
+   "present": 0,
+   "expected": 8,
+   "collected": 0
+  },
+  "session": {
+   "id": "52b1ca68-86db-47fa-a597-23ba4ba3908b",
+   "date": "2026-11-26",
+   "kind": "regular",
+   "note": null,
+   "grade": "الصف الثالث الثانوي",
+   "price": 60,
+   "status": "open",
+   "end_time": "18:00",
+   "group_id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "group_name": "الثالث الثانوي — مجموعة أ",
+   "start_time": "16:00",
+   "center_name": "سنتر النور",
+   "billing_mode": "per_session",
+   "next_homework": "حل تمارين الفصل الثالث ص 45"
+  }
+ },
+ "search_students": [
+  {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "rank": 1,
+   "phone": "01001000000",
+   "groups": "الثالث الثانوي — مجموعة أ",
+   "status": "active",
+   "balance": 0,
+   "matched": "code",
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "center_name": "سنتر النور"
+  },
+  {
+   "id": "ea1ce029-e574-46e4-8894-9c7f8f50af96",
+   "code": "10009",
+   "name": "حسن محمد عثمان",
+   "rank": 1,
+   "phone": null,
+   "groups": "الأول الثانوي — مجموعة ج",
+   "status": "active",
+   "balance": 0,
+   "matched": "code",
+   "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+   "center_name": "سنتر المستقبل"
+  },
+  "… (+1 عناصر أخرى، الإجمالي 3)"
+ ],
+ "student_profile": {
+  "cards": [
+   {
+    "code": "10001",
+    "reason": null,
+    "status": "used",
+    "used_at": "2026-11-26T08:41:04.513966+02:00",
+    "voided_at": null
+   }
+  ],
+  "ledger": [
+   {
+    "at": "2026-11-26T08:41:04.513966+02:00",
+    "id": "75cc4404-ec81-4968-a34d-bdfe29b8eb59",
+    "date": "2026-10-29",
+    "kind": "session",
+    "type": "charge",
+    "label": "حصة الثالث الثانوي — مجموعة أ",
+    "amount": 60,
+    "voided": false
+   },
+   {
+    "at": "2026-11-26T08:41:04.513966+02:00",
+    "id": "906ee99a-30ee-4903-a989-dbe393ae0a6c",
+    "date": "2026-11-01",
+    "kind": "session",
+    "type": "charge",
+    "label": "حصة الثالث الثانوي — مجموعة أ",
+    "amount": 60,
+    "voided": false
+   },
+   "… (+7 عناصر أخرى، الإجمالي 9)"
+  ],
+  "scores": [
+   {
+    "pct": 65,
+    "kind": "homework",
+    "score": 6.5,
+    "title": "واجب الأسبوع",
+    "total": 10,
+    "absent": false,
+    "held_on": "2026-11-23",
+    "group_avg": 7.38,
+    "group_name": "الثالث الثانوي — مجموعة أ",
+    "assessment_id": "ea9e1d63-e1fc-4f97-be57-7340077e4685"
+   },
+   {
+    "pct": 70,
+    "kind": "exam",
+    "score": 14,
+    "title": "امتحان الشهر",
+    "total": 20,
+    "absent": false,
+    "held_on": "2026-11-19",
+    "group_avg": 13.93,
+    "group_name": "الثالث الثانوي — مجموعة أ",
+    "assessment_id": "bf65c09c-bed6-4681-8b76-42b7e5b31195"
+   }
+  ],
+  "balance": {
+   "paid": 480,
+   "balance": 0,
+   "charged": 480
+  },
+  "student": {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "notes": null,
+   "status": "active",
+   "deleted": false,
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "joined_on": "2026-10-22",
+   "photo_url": null,
+   "center_name": "سنتر النور",
+   "father_phone": "01001000000",
+   "mother_phone": "01203000000",
+   "student_phone": "01112000000",
+   "primary_guardian": "mother"
+  },
+  "messages": [],
+  "attendance": {
+   "rows": [
+    {
+     "id": "71a145c2-a494-4cb8-8cb6-68545f277420",
+     "date": "2026-11-22",
+     "status": "present",
+     "homework": "complete",
+     "is_guest": false,
+     "group_name": "الثالث الثانوي — مجموعة أ",
+     "scanned_at": "2026-11-22T16:03:00+02:00",
+     "start_time": "16:00"
+    },
+    {
+     "id": "092ae0a8-31ff-479b-bda1-ac7bff387e58",
+     "date": "2026-11-19",
+     "status": "present",
+     "homework": "complete",
+     "is_guest": false,
+     "group_name": "الثالث الثانوي — مجموعة أ",
+     "scanned_at": "2026-11-19T16:10:00+02:00",
+     "start_time": "16:00"
+    },
+    "… (+6 عناصر أخرى، الإجمالي 8)"
+   ],
+   "summary": {
+    "pct": 100,
+    "late": 0,
+    "total": 8,
+    "absent": 0,
+    "excused": 0,
+    "present": 8
+   },
+   "homework": {
+    "none": 1,
+    "partial": 1,
+    "complete": 6
+   }
+  },
+  "enrollments": [
+   {
+    "id": "553972cb-2458-418b-b754-97b30b6e1daf",
+    "grade": "الصف الثالث الثانوي",
+    "price": 60,
+    "status": "active",
+    "ends_on": null,
+    "is_free": false,
+    "group_id": "1aef716b-3019-445d-8c75-e200faef7516",
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "starts_on": "2026-10-22",
+    "group_name": "الثالث الثانوي — مجموعة أ",
+    "center_name": "سنتر النور",
+    "billing_mode": "per_session",
+    "discount_pct": 0,
+    "pkg_remaining": 0,
+    "special_price": null
+   }
+  ]
+ },
+ "checkin (ok)": {
+  "late": false,
+  "group": {
+   "id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "name": "الثالث الثانوي — مجموعة أ"
+  },
+  "level": "green",
+  "billed": 60,
+  "result": "ok",
+  "balance": 60,
+  "message": "تم تسجيل الحضور",
+  "student": {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "status": "active",
+   "photo_url": null
+  },
+  "warnings": [],
+  "attendance": {
+   "id": "d0ff4c6d-3552-4352-bd84-6572a6cd28d1",
+   "status": "present",
+   "homework": null,
+   "is_guest": false,
+   "scanned_at": "2026-11-26T08:41:04.63391+02:00"
+  },
+  "last_homework": {
+   "date": "2026-11-22",
+   "status": "complete"
+  }
+ },
+ "checkin (unknown_code)": {
+  "code": "99999",
+  "level": "red",
+  "result": "unknown_code",
+  "message": "الكود 99999 غير موجود بين الكروت المطبوعة."
+ },
+ "checkin (duplicate)": {
+  "group": {
+   "id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "name": "الثالث الثانوي — مجموعة أ"
+  },
+  "level": "yellow",
+  "result": "duplicate",
+  "balance": 60,
+  "message": "تم تسجيل أحمد محمد السيد من قبل في هذه الحصة.",
+  "student": {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "status": "active",
+   "photo_url": null
+  },
+  "attendance": {
+   "id": "d0ff4c6d-3552-4352-bd84-6572a6cd28d1",
+   "status": "present",
+   "homework": null,
+   "is_guest": false,
+   "scanned_at": "2026-11-26T08:41:04.63391+02:00"
+  },
+  "last_homework": {
+   "date": "2026-11-22",
+   "status": "complete"
+  }
+ },
+ "set_homework": {
+  "ok": true,
+  "homework": "complete",
+  "previous": null,
+  "attendance_id": "d0ff4c6d-3552-4352-bd84-6572a6cd28d1"
+ },
+ "uncheckin": {
+  "ok": true
+ },
+ "collect_payment": {
+  "ok": true,
+  "amount": 10,
+  "duplicate": false,
+  "payment_id": "d057453e-8418-407d-bc10-4323d0f97250",
+  "receipt_no": 20,
+  "student_name": "أحمد محمد السيد",
+  "balance_after": -10
+ },
+ "payments_log": [
+  {
+   "id": "d057453e-8418-407d-bc10-4323d0f97250",
+   "note": null,
+   "amount": 10,
+   "method": "cash",
+   "paid_on": "2026-11-26",
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "voided_at": null,
+   "created_at": "2026-11-26T08:41:04.644802+02:00",
+   "receipt_no": 20,
+   "session_id": null,
+   "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "center_name": "سنتر النور",
+   "collected_by": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5",
+   "student_code": "10001",
+   "student_name": "أحمد محمد السيد",
+   "collected_by_name": "أ/ سامي — رياضيات"
+  }
+ ],
+ "receipt_data": {
+  "org": {
+   "name": "أ/ سامي — رياضيات",
+   "phones": [],
+   "subject": "رياضيات",
+   "currency": "ج",
+   "logo_url": null
+  },
+  "note": null,
+  "amount": 10,
+  "center": "سنتر النور",
+  "method": "cash",
+  "voided": false,
+  "paid_on": "2026-11-26",
+  "student": {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "code": "10001",
+   "name": "أحمد محمد السيد"
+  },
+  "created_at": "2026-11-26T08:41:04.644802+02:00",
+  "receipt_no": 20,
+  "balance_now": -10,
+  "collected_by": "أ/ سامي — رياضيات"
+ },
+ "overdue_list": {
+  "rows": [
+   {
+    "code": "10007",
+    "name": "كريم علي منصور",
+    "paid": 0,
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": 480,
+    "charged": 480,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "student_id": "605683d1-0d56-436a-8a0b-cb18d0b76ec4",
+    "center_name": "سنتر النور",
+    "father_phone": "01001081474",
+    "mother_phone": null,
+    "student_phone": "01112043866",
+    "last_payment_at": null,
+    "primary_guardian": "father"
+   },
+   {
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "paid": 0,
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": 360,
+    "charged": 360,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "student_id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1",
+    "center_name": "سنتر النور",
+    "father_phone": "01001122211",
+    "mother_phone": null,
+    "student_phone": "01112065799",
+    "last_payment_at": null,
+    "primary_guardian": "father"
+   },
+   "… (+8 عناصر أخرى، الإجمالي 10)"
+  ],
+  "total": 2840
+ },
+ "daily_summary": {
+  "date": "2026-11-26",
+  "centers": [
+   {
+    "cash": 0,
+    "dues": 0,
+    "voided": 0,
+    "by_staff": [],
+    "receipts": 0,
+    "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+    "collected": 0,
+    "center_name": "سنتر المستقبل"
+   },
+   {
+    "cash": 10,
+    "dues": 0,
+    "voided": 0,
+    "by_staff": [
+     {
+      "name": "أ/ سامي — رياضيات",
+      "amount": 10,
+      "staff_id": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5"
+     }
+    ],
+    "receipts": 1,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "collected": 10,
+    "center_name": "سنتر النور"
+   }
+  ],
+  "total_collected": 10
+ },
+ "closing_preview": {
+  "date": "2026-11-26",
+  "closing": null,
+  "receipts": 1,
+  "by_center": [
+   {
+    "cash": 10,
+    "name": "سنتر النور",
+    "other": 0,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689"
+   }
+  ],
+  "other_total": 0,
+  "expected_cash": 10
+ },
+ "list_closings": [],
+ "list_expenses": [],
+ "list_assessments": [
+  {
+   "id": "fe86ff2d-c4ea-44f7-809f-acf57e7249fb",
+   "avg": 7.19,
+   "kind": "homework",
+   "title": "واجب الأسبوع",
+   "total": 10,
+   "scored": 8,
+   "status": "closed",
+   "entered": 8,
+   "held_on": "2026-11-23",
+   "expected": 8,
+   "group_id": "1133f3a0-1f0b-46d3-87d6-43734c4bcb3b",
+   "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+   "created_at": "2026-11-26T08:41:04.513966+02:00",
+   "group_name": "الأول الثانوي — مجموعة ج",
+   "center_name": "سنتر المستقبل"
+  },
+  {
+   "id": "ea9e1d63-e1fc-4f97-be57-7340077e4685",
+   "avg": 7.38,
+   "kind": "homework",
+   "title": "واجب الأسبوع",
+   "total": 10,
+   "scored": 8,
+   "status": "closed",
+   "entered": 8,
+   "held_on": "2026-11-23",
+   "expected": 8,
+   "group_id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "created_at": "2026-11-26T08:41:04.513966+02:00",
+   "group_name": "الثالث الثانوي — مجموعة أ",
+   "center_name": "سنتر النور"
+  },
+  "… (+4 عناصر أخرى، الإجمالي 6)"
+ ],
+ "assessment_sheet": {
+  "rows": [
+   {
+    "code": "10021",
+    "name": "جنى حسن عثمان",
+    "score": 5.5,
+    "absent": false,
+    "entered": true,
+    "student_id": "f750d9e1-648b-43c8-bb10-fe808d2cdfb9",
+    "student_status": "active"
+   },
+   {
+    "code": "10009",
+    "name": "حسن محمد عثمان",
+    "score": 9.5,
+    "absent": false,
+    "entered": true,
+    "student_id": "ea1ce029-e574-46e4-8894-9c7f8f50af96",
+    "student_status": "active"
+   },
+   "… (+6 عناصر أخرى، الإجمالي 8)"
+  ],
+  "counts": {
+   "total": 8,
+   "entered": 8,
+   "remaining": 0
+  },
+  "assessment": {
+   "id": "fe86ff2d-c4ea-44f7-809f-acf57e7249fb",
+   "kind": "homework",
+   "title": "واجب الأسبوع",
+   "total": 10,
+   "status": "closed",
+   "held_on": "2026-11-23",
+   "group_id": "1133f3a0-1f0b-46d3-87d6-43734c4bcb3b",
+   "group_name": "الأول الثانوي — مجموعة ج",
+   "center_name": "سنتر المستقبل"
+  }
+ },
+ "assessment_results": {
+  "stats": {
+   "avg": 7.19,
+   "max": 9.5,
+   "min": 5.5,
+   "count": 8,
+   "avg_pct": 71.9,
+   "pass_count": 8
+  },
+  "missing": [],
+  "ranking": [
+   {
+    "pct": 95,
+    "code": "10009",
+    "name": "حسن محمد عثمان",
+    "rank": 1,
+    "score": 9.5,
+    "student_id": "ea1ce029-e574-46e4-8894-9c7f8f50af96"
+   },
+   {
+    "pct": 90,
+    "code": "10024",
+    "name": "هبة إبراهيم الجمل",
+    "rank": 2,
+    "score": 9,
+    "student_id": "181731fe-26ce-4c43-b4fd-71ac3e4ea243"
+   },
+   "… (+6 عناصر أخرى، الإجمالي 8)"
+  ],
+  "assessment": {
+   "id": "fe86ff2d-c4ea-44f7-809f-acf57e7249fb",
+   "kind": "homework",
+   "title": "واجب الأسبوع",
+   "total": 10,
+   "held_on": "2026-11-23",
+   "group_id": "1133f3a0-1f0b-46d3-87d6-43734c4bcb3b",
+   "group_name": "الأول الثانوي — مجموعة ج"
+  }
+ },
+ "save_score": {
+  "ok": true,
+  "score": 5,
+  "absent": false,
+  "entered": 9,
+  "remaining": 0,
+  "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58"
+ },
+ "build_queue": [
+  {
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "sent": false,
+   "vars": {
+    "السنتر": "سنتر النور",
+    "التاريخ": "26/11/2026",
+    "المتبقي": "لا يوجد متبقي",
+    "آخر_درجة": "واجب الأسبوع: 5 من 10",
+    "المجموعة": "الثالث الثانوي — مجموعة أ",
+    "اسم_الطالب": "أحمد محمد السيد",
+    "اسم_المعلم": "أ/ سامي — رياضيات",
+    "كود_الطالب": "10001",
+    "نص_التغيير": "",
+    "ملخص_الواجب": "كامل 6 · ناقص 1 · لم يُنجز 1",
+    "نسبة_الحضور": "8 من 8 (100%)",
+    "رابط_البوابة": "",
+    "الحصة_القادمة": "الخميس 26/11 الساعة 4:00 م — سنتر النور",
+    "الواجب_القادم": "حل تمارين الفصل الثالث ص 45"
+   },
+   "guardian": "mother",
+   "to_phone": "01203000000",
+   "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58"
+  }
+ ],
+ "analytics_today": {
+  "date": "2026-11-26",
+  "absent": 0,
+  "present": 0,
+  "expected": 24,
+  "sessions": [
+   {
+    "id": "52b1ca68-86db-47fa-a597-23ba4ba3908b",
+    "status": "open",
+    "present": 0,
+    "expected": 8,
+    "collected": 0,
+    "group_name": "الثالث الثانوي — مجموعة أ",
+    "start_time": "16:00",
+    "center_name": "سنتر النور"
+   },
+   {
+    "id": "6c9ff3ab-b57b-4629-b616-1760d5691717",
+    "status": "open",
+    "present": 0,
+    "expected": 8,
+    "collected": 0,
+    "group_name": "الأول الثانوي — مجموعة ج",
+    "start_time": "17:00",
+    "center_name": "سنتر المستقبل"
+   },
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "collected": 10,
+  "outstanding_today": 0,
+  "outstanding_total": 2840
+ },
+ "analytics_group": {
+  "group": {
+   "id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "name": "الثالث الثانوي — مجموعة أ",
+   "students": 8
+  },
+  "sessions": [
+   {
+    "date": "2026-10-29",
+    "absent": 2,
+    "present": 6,
+    "expected": 8
+   },
+   {
+    "date": "2026-11-01",
+    "absent": 2,
+    "present": 6,
+    "expected": 8
+   },
+   "… (+7 عناصر أخرى، الإجمالي 9)"
+  ],
+  "students": [
+   {
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "hw_pct": 66.7,
+    "att_pct": 75,
+    "avg_pct": 70,
+    "student_id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1"
+   },
+   {
+    "code": "10019",
+    "name": "رنا عبد الله منصور",
+    "hw_pct": 33.3,
+    "att_pct": 75,
+    "avg_pct": 65,
+    "student_id": "fea58a58-8c3a-47ac-b5d4-a8f96c25c654"
+   },
+   "… (+6 عناصر أخرى، الإجمالي 8)"
+  ],
+  "assessments": [
+   {
+    "id": "bf65c09c-bed6-4681-8b76-42b7e5b31195",
+    "avg": 13.93,
+    "max": 19,
+    "min": 8.5,
+    "kind": "exam",
+    "title": "امتحان الشهر",
+    "total": 20,
+    "avg_pct": 69.6,
+    "held_on": "2026-11-19"
+   },
+   {
+    "id": "ea9e1d63-e1fc-4f97-be57-7340077e4685",
+    "avg": 7.38,
+    "max": 9,
+    "min": 5,
+    "kind": "homework",
+    "title": "واجب الأسبوع",
+    "total": 10,
+    "avg_pct": 73.8,
+    "held_on": "2026-11-23"
+   }
+  ],
+  "homework_pct": 75.4,
+  "avg_score_pct": 71.8,
+  "attendance_pct": 89.1
+ },
+ "analytics_student": {
+  "trend": "unknown",
+  "scores": [
+   {
+    "pct": 70,
+    "date": "2026-11-19",
+    "score": 14,
+    "title": "امتحان الشهر",
+    "total": 20
+   },
+   {
+    "pct": 65,
+    "date": "2026-11-23",
+    "score": 6.5,
+    "title": "واجب الأسبوع",
+    "total": 10
+   },
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "recent_avg": 61.7,
+  "previous_avg": null,
+  "absence_streak": 0,
+  "attendance_pct": 100
+ },
+ "analytics_finance": {
+  "to": "2026-11-26",
+  "from": "2026-11-01",
+  "daily": [
+   {
+    "date": "2026-11-20",
+    "receipts": 3,
+    "collected": 1280
+   },
+   {
+    "date": "2026-11-21",
+    "receipts": 3,
+    "collected": 500
+   },
+   "… (+5 عناصر أخرى، الإجمالي 7)"
+  ],
+  "months": 1,
+  "centers": [
+   {
+    "dues": 320,
+    "name": "سنتر المستقبل",
+    "expenses": 0,
+    "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+    "collected": 1416,
+    "share_pct": 0,
+    "outstanding": 800,
+    "rent_monthly": 1500
+   },
+   {
+    "dues": 5100,
+    "name": "سنتر النور",
+    "expenses": 0,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "collected": 5770,
+    "share_pct": 20,
+    "outstanding": 2040,
+    "rent_monthly": 0
+   }
+  ],
+  "monthly": [
+   {
+    "month": "2026-11",
+    "collected": 7186
+   }
+  ],
+  "is_owner": true,
+  "general_expenses": 0,
+  "outstanding_total": 2840
+ },
+ "alert_list (absent2)": {
+  "kind": "absent2",
+  "rows": [
+   {
+    "code": "10011",
+    "name": "آية عبد الله فتحي",
+    "value": 2,
+    "detail": "غاب آخر حصتين متتاليتين",
+    "groups": "الثاني الثانوي — مجموعة ب",
+    "student_id": "0c25973c-fbec-4de0-82ef-3fbcd8cd85c2",
+    "center_name": "سنتر النور"
+   },
+   {
+    "code": "10023",
+    "name": "دينا علي فتحي",
+    "value": 2,
+    "detail": "غاب آخر حصتين متتاليتين",
+    "groups": "الثاني الثانوي — مجموعة ب",
+    "student_id": "11cdf842-daf8-412d-9257-ab9e828951ee",
+    "center_name": "سنتر النور"
+   }
+  ]
+ },
+ "alert_list (owes)": {
+  "kind": "owes",
+  "rows": [
+   {
+    "code": "10007",
+    "name": "كريم علي منصور",
+    "value": 480,
+    "detail": "عليه مبلغ",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "student_id": "605683d1-0d56-436a-8a0b-cb18d0b76ec4",
+    "center_name": "سنتر النور"
+   },
+   {
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "value": 360,
+    "detail": "عليه مبلغ",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "student_id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1",
+    "center_name": "سنتر النور"
+   },
+   "… (+8 عناصر أخرى، الإجمالي 10)"
+  ]
+ },
+ "alert_list (homework)": {
+  "kind": "homework",
+  "rows": [
+   {
+    "code": "10014",
+    "name": "نور خالد حجازي",
+    "value": 4,
+    "detail": "واجب ناقص أو غير معمول في 4 من آخر 4 حصص",
+    "groups": "الثاني الثانوي — مجموعة ب",
+    "student_id": "b9f3a9b8-ecbe-48b0-9f16-6b4ca4f37073",
+    "center_name": "سنتر النور"
+   },
+   {
+    "code": "10009",
+    "name": "حسن محمد عثمان",
+    "value": 3,
+    "detail": "واجب ناقص أو غير معمول في 3 من آخر 4 حصص",
+    "groups": "الأول الثانوي — مجموعة ج",
+    "student_id": "ea1ce029-e574-46e4-8894-9c7f8f50af96",
+    "center_name": "سنتر المستقبل"
+   },
+   "… (+2 عناصر أخرى، الإجمالي 4)"
+  ]
+ },
+ "alert_list (low_scores)": {
+  "kind": "low_scores",
+  "rows": [
+   {
+    "code": "10005",
+    "name": "عمر حسن سليمان",
+    "value": 47.5,
+    "detail": "متوسط آخر 2 درجات: 48%",
+    "groups": "الثاني الثانوي — مجموعة ب",
+    "student_id": "1464b5c2-f5f8-4cfd-9d3f-ff2aba97aa04",
+    "center_name": "سنتر النور"
+   }
+  ]
+ },
+ "message_history": [],
+ "list_card_batches": [
+  {
+   "new": 30,
+   "last": "10130",
+   "used": 0,
+   "void": 0,
+   "batch": 2,
+   "count": 30,
+   "first": "10101",
+   "created_at": "2026-11-26T08:41:04.513966+02:00"
+  },
+  {
+   "new": 0,
+   "last": "10024",
+   "used": 24,
+   "void": 0,
+   "batch": 1,
+   "count": 24,
+   "first": "10001",
+   "created_at": "2026-11-26T08:41:04.513966+02:00"
+  }
+ ],
+ "generate_cards": {
+  "last": "20003",
+  "batch": 3,
+  "codes": [
+   "20001",
+   "20002",
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "count": 3,
+  "first": "20001"
+ },
+ "batch_codes": [
+  {
+   "code": "20001",
+   "status": "new"
+  },
+  {
+   "code": "20002",
+   "status": "new"
+  },
+  "… (+1 عناصر أخرى، الإجمالي 3)"
+ ],
+ "export_page (students)": [
+  {
+   "code": "10011",
+   "name": "آية عبد الله فتحي",
+   "center": "سنتر النور",
+   "groups": "الثاني الثانوي — مجموعة ب",
+   "status": "active",
+   "balance": 0,
+   "joined_on": "2026-10-22",
+   "father_phone": "01001135790",
+   "mother_phone": null,
+   "student_phone": "01112073110",
+   "primary_guardian": "father"
+  },
+  {
+   "code": "10001",
+   "name": "أحمد محمد السيد",
+   "center": "سنتر النور",
+   "groups": "الثالث الثانوي — مجموعة أ",
+   "status": "active",
+   "balance": -10,
+   "joined_on": "2026-10-22",
+   "father_phone": "01001000000",
+   "mother_phone": "01203000000",
+   "student_phone": "01112000000",
+   "primary_guardian": "mother"
+  },
+  "… (+1 عناصر أخرى، الإجمالي 3)"
+ ],
+ "audit_recent": [
+  {
+   "at": "2026-11-26T08:41:04.673052+02:00",
+   "id": 982,
+   "after": {
+    "id": "818d15c6-aeb7-492d-bfc6-2432a375fb8a",
+    "score": 5,
+    "absent": false,
+    "org_id": "68b777ca-d630-4f80-9fd3-55332011341d",
+    "center_id": "71114fae-6046-4985-8f74-5cb41df64683",
+    "entered_at": "2026-11-26T08:41:04.673052+02:00",
+    "entered_by": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5",
+    "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+    "updated_at": "2026-11-26T08:41:04.673052+02:00",
+    "assessment_id": "fe86ff2d-c4ea-44f7-809f-acf57e7249fb"
+   },
+   "label": "أحمد محمد السيد — واجب الأسبوع",
+   "action": "insert",
+   "before": null,
+   "entity": "scores",
+   "entity_id": "818d15c6-aeb7-492d-bfc6-2432a375fb8a",
+   "staff_name": "أ/ سامي — رياضيات"
+  },
+  {
+   "at": "2026-11-26T08:41:04.644802+02:00",
+   "id": 981,
+   "after": {
+    "id": "d057453e-8418-407d-bc10-4323d0f97250",
+    "note": null,
+    "amount": 10,
+    "method": "cash",
+    "org_id": "68b777ca-d630-4f80-9fd3-55332011341d",
+    "paid_on": "2026-11-26",
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "client_id": "00000000-0000-4000-8000-000000000001",
+    "voided_at": null,
+    "voided_by": null,
+    "created_at": "2026-11-26T08:41:04.644802+02:00",
+    "receipt_no": 20,
+    "session_id": null,
+    "student_id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+    "void_reason": null,
+    "collected_by": "678e6cda-e016-4f0e-bbfb-c3d6cc098da5"
+   },
+   "label": "أحمد محمد السيد",
+   "action": "insert",
+   "before": null,
+   "entity": "payments",
+   "entity_id": "d057453e-8418-407d-bc10-4323d0f97250",
+   "staff_name": "أ/ سامي — رياضيات"
+  },
+  "… (+1 عناصر أخرى، الإجمالي 3)"
+ ],
+ "list_trash": [],
+ "register_student": {
+  "code": "20001",
+  "name": "طالب جديد للتجربة",
+  "group": {
+   "id": "1aef716b-3019-445d-8c75-e200faef7516",
+   "name": "الثالث الثانوي — مجموعة أ"
+  },
+  "center": {
+   "id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+   "name": "سنتر النور"
+  },
+  "warnings": [],
+  "student_id": "153262fc-b8c3-4a62-9dae-63080285923d",
+  "enrollment_id": "c6892fbe-446f-4c6e-abe5-fcc1d610f02d"
+ },
+ "create_invite": {
+  "code": "31143FC8",
+  "expires_at": "2026-12-03T08:41:04.732154+02:00"
+ },
+ "add_exception (extra)": {
+  "id": "3a3e2597-f330-4ae6-8666-77d2829d07a8",
+  "text": "حصة إضافية يوم 2026-11-26 الساعة 12:00 (مراجعة)",
+  "student_ids": [
+   "005b96f4-ddca-4378-9f2d-d141d6a60217",
+   "153262fc-b8c3-4a62-9dae-63080285923d",
+   "… (+7 عناصر أخرى، الإجمالي 9)"
+  ],
+  "skipped_sessions": 0
+ },
+ "list_students": {
+  "rows": [
+   {
+    "id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1",
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": 360,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "group_ids": [
+     "1aef716b-3019-445d-8c75-e200faef7516"
+    ],
+    "joined_on": "2026-10-22",
+    "photo_url": null,
+    "center_name": "سنتر النور"
+   },
+   {
+    "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+    "code": "10001",
+    "name": "أحمد محمد السيد",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": -10,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "group_ids": [
+     "1aef716b-3019-445d-8c75-e200faef7516"
+    ],
+    "joined_on": "2026-10-22",
+    "photo_url": null,
+    "center_name": "سنتر النور"
+   },
+   "… (+1 عناصر أخرى، الإجمالي 3)"
+  ],
+  "limit": 3,
+  "total": 9,
+  "offset": 0
+ },
+ "list_students (owes, by balance)": {
+  "rows": [
+   {
+    "id": "605683d1-0d56-436a-8a0b-cb18d0b76ec4",
+    "code": "10007",
+    "name": "كريم علي منصور",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": 480,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "group_ids": [
+     "1aef716b-3019-445d-8c75-e200faef7516"
+    ],
+    "joined_on": "2026-10-22",
+    "photo_url": null,
+    "center_name": "سنتر النور"
+   },
+   {
+    "id": "c4b6b4ef-ed29-49d9-b6ef-d98243a277c1",
+    "code": "10010",
+    "name": "إبراهيم محمود رمضان",
+    "groups": "الثالث الثانوي — مجموعة أ",
+    "status": "active",
+    "balance": 360,
+    "center_id": "67cf74c9-21fd-498f-a9fd-4cc2297c5689",
+    "group_ids": [
+     "1aef716b-3019-445d-8c75-e200faef7516"
+    ],
+    "joined_on": "2026-10-22",
+    "photo_url": null,
+    "center_name": "سنتر النور"
+   }
+  ],
+  "limit": 2,
+  "total": 10,
+  "offset": 0
+ },
+ "check_card (used)": {
+  "code": "10001",
+  "state": "used",
+  "message": "هذا الكارت مسجَّل لطالب بالفعل.",
+  "student": {
+   "id": "4683123d-ae56-4832-bc62-b23c9a1cef58",
+   "name": "أحمد محمد السيد"
+  }
+ },
+ "check_card (new)": {
+  "code": "20002",
+  "state": "new",
+  "message": "الكارت جاهز للتسجيل."
+ },
+ "check_card (unknown)": {
+  "code": "99999",
+  "state": "unknown",
+  "message": "هذا الكود غير مطبوع في أي دفعة."
+ },
+ "add_group_charge": {
+  "ok": true,
+  "count": 9,
+  "total": 180,
+  "amount": 20
+ },
+ "portal_data": {
+  "ok": true,
+  "results": [
+   {
+    "groups": [
+     {
+      "id": "1aef716b-3019-445d-8c75-e200faef7516",
+      "name": "الثالث الثانوي — مجموعة أ",
+      "grade": "الصف الثالث الثانوي",
+      "schedule": [
+       {
+        "day": "الأحد",
+        "weekday": 0,
+        "end_time": "18:00",
+        "start_time": "16:00"
+       },
+       {
+        "day": "الخميس",
+        "weekday": 4,
+        "end_time": "18:00",
+        "start_time": "16:00"
+       }
+      ],
+      "center_name": "سنتر النور",
+      "next_homework": "حل تمارين الفصل الثالث ص 45"
+     }
+    ],
+    "scores": [
+     {
+      "pct": 65,
+      "kind": "homework",
+      "score": 6.5,
+      "title": "واجب الأسبوع",
+      "total": 10,
+      "absent": false,
+      "held_on": "2026-11-23",
+      "group_avg": 7.38,
+      "group_name": "الثالث الثانوي — مجموعة أ"
+     },
+     {
+      "pct": 50,
+      "kind": "homework",
+      "score": 5,
+      "title": "واجب الأسبوع",
+      "total": 10,
+      "absent": false,
+      "held_on": "2026-11-23",
+      "group_avg": 6.94,
+      "group_name": "الأول الثانوي — مجموعة ج"
+     },
+     "… (+1 عناصر أخرى، الإجمالي 3)"
+    ],
+    "account": {
+     "paid": 490,
+     "recent": [
+      {
+       "at": "2026-11-26T08:41:04.746703+02:00",
+       "date": "2026-11-26",
+       "type": "charge",
+       "label": "ملزمة الفصل الأول",
+       "amount": 20
+      },
+      {
+       "at": "2026-11-26T08:41:04.644802+02:00",
+       "date": "2026-11-26",
+       "type": "payment",
+       "label": "دفعة — إيصال 20",
+       "amount": 10
+      },
+      "… (+9 عناصر أخرى، الإجمالي 11)"
+     ],
+     "balance": 10,
+     "charged": 500,
+     "currency": "ج"
+    },
+    "student": {
+     "code": "10001",
+     "name": "أحمد محمد السيد",
+     "status": "active",
+     "center_name": "سنتر النور"
+    },
+    "teacher": {
+     "name": "أ/ سامي — رياضيات",
+     "subject": "رياضيات",
+     "currency": "ج",
+     "logo_url": null
+    },
+    "attendance": {
+     "rows": [
+      {
+       "date": "2026-11-22",
+       "status": "present",
+       "homework": "complete",
+       "group_name": "الثالث الثانوي — مجموعة أ",
+       "start_time": "16:00"
+      },
+      {
+       "date": "2026-11-19",
+       "status": "present",
+       "homework": "complete",
+       "group_name": "الثالث الثانوي — مجموعة أ",
+       "start_time": "16:00"
+      },
+      "… (+6 عناصر أخرى، الإجمالي 8)"
+     ],
+     "summary": {
+      "pct": 100,
+      "late": 0,
+      "total": 8,
+      "absent": 0,
+      "excused": 0,
+      "present": 8
+     },
+     "homework": {
+      "none": 1,
+      "partial": 1,
+      "complete": 6
+     }
+    },
+    "next_session": {
+     "date": "2026-11-26",
+     "kind": "extra",
+     "note": "مراجعة",
+     "text": "الخميس 26/11 الساعة 12:00 م — سنتر النور",
+     "weekday": "الخميس",
+     "end_time": "14:00",
+     "group_name": "الثالث الثانوي — مجموعة أ",
+     "start_time": "12:00",
+     "center_name": "سنتر النور"
+    }
+   }
+  ]
+ }
+}
